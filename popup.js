@@ -196,7 +196,7 @@ function renderHistory() {
         <li class="history-item">
           <div class="history-dot ${item.success ? 'ok' : 'err'}"></div>
           <div>
-            <div class="history-msg">${item.message}</div>
+            <div class="history-msg">${escapeHtml(item.message)}</div>
             <div class="history-date">${dateStr}</div>
           </div>
         </li>`;
@@ -205,6 +205,13 @@ function renderHistory() {
 }
 
 // ── Helpers ───────────────────────────────────────────────────
+// Mensagens do histórico podem conter texto vindo do Pergamum
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text ?? '';
+  return div.innerHTML;
+}
+
 function setLoading(loading) {
   btnRenovar.disabled = loading;
   if (loading) {

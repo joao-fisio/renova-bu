@@ -62,7 +62,11 @@ Como a extensão não está nas lojas oficiais, como Chrome Web Store ou Microso
     
   - seleciona todos os livros disponíveis;
     
-  - clica em **"Gravar"**.
+  - clica em **"Gravar"**;
+    
+  - lê o resultado mostrado pelo Pergamum e fecha a aba.
+    
+  Cada etapa espera a página carregar de verdade e, se o login ou a página de renovação falharem, a extensão tenta novamente. O resultado aparece também em uma notificação, já que o popup costuma fechar quando a aba do Pergamum abre. Se não for possível concluir, **a aba fica aberta** para você conferir e terminar manualmente.
     
 
 ## 📅 Agendamento
